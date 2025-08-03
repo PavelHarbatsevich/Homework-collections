@@ -32,7 +32,7 @@ func findEvenNumbers(numbers: [Int]) -> [Int] {
     var evenNumbers = [Int]()
     
     for i in numbers {
-        if i % 2 != 1 {
+        if i % 2 == 0 {
             evenNumbers.append(i)
             print(evenNumbers)
         }
@@ -123,11 +123,7 @@ print("i don't have - \(favoriteFruits.subtracting(fruitsInMyHome)) in my home")
 //Проверьте эту функцию с Int, String и Bool.
 
 func areEqual<T: Equatable>(_ firstValue: T, _ secondValue: T) -> Bool {
-    if firstValue == secondValue {
-        return true
-    } else {
-        return false
-    }
+    return firstValue == secondValue
 }
 
 areEqual(1, 1)
